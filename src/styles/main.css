@@ -1,13 +1,14 @@
 /* Base Styles & Variables */
 :root {
     /* Color Palette */
-    --primary-color: #2c3e50;
-    --secondary-color: #3498db;
-    --accent-color: #e74c3c;
-    --light-color: #ecf0f1;
-    --dark-color: #2c3e50;
-    --text-color: #333;
-    --text-light: #7f8c8d;
+    --primary-color: #003366;        /* Berkeley Blue */
+    --secondary-color: #228B22;      /* Forest Green */
+    --accent-color: #007C91;         /* Cerulean */
+    --light-color: #E0E0E0;          /* Platinum */
+    --highlight-color: #ADD8E6;      /* Light Blue */
+    --dark-color: #003366;           /* Berkeley Blue */
+    --text-color: #333333;
+    --text-light: #555555;
     --white: #ffffff;
     --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     
